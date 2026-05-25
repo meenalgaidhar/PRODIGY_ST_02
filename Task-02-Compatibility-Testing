@@ -1,0 +1,179 @@
+
+TC-001: Homepage Layout — Chrome Desktop
+
+Test Case ID: TC-001
+Test Description: Verify homepage renders correctly on Chrome (Desktop).
+Preconditions: Chrome browser installed; stable internet connection.
+Test Steps:
+
+Open Chrome browser
+Navigate to https://shoplane-by-lassie.netlify.app/
+Observe page layout, images, navbar, and footer
+
+
+Expected Result: All elements render properly with no overflow, broken images, or misaligned sections
+
+
+TC-002: Homepage Layout — Firefox Desktop
+
+Test Case ID: TC-002
+Test Description: Verify homepage renders correctly on Firefox (Desktop).
+Preconditions: Firefox browser installed.
+Test Steps:
+
+Open Firefox
+Navigate to the website
+Check navbar, hero section, product grid, and footer alignment
+
+
+Expected Result: Layout matches Chrome rendering; no visual discrepancies
+
+
+TC-003: Homepage Layout — Safari Desktop
+
+Test Case ID: TC-003
+Test Description: Verify homepage renders correctly on Safari (Desktop/macOS).
+Preconditions: Safari browser on macOS.
+Test Steps:
+
+Open Safari
+Navigate to the website
+Check fonts, flexbox/grid layout, and button styles
+
+
+Expected Result: Page displays consistently; CSS properties render without vendor prefix issues
+
+
+TC-004: Homepage Layout — Microsoft Edge Desktop
+
+Test Case ID: TC-004
+Test Description: Verify homepage renders correctly on Edge (Desktop).
+Preconditions: Edge browser installed.
+Test Steps:
+
+Open Edge
+Navigate to the website
+Inspect layout, images, and interactive elements
+
+
+Expected Result: No layout shifts or broken elements observed
+
+
+TC-005: Responsive Layout — Mobile View (Chrome)
+
+Test Case ID: TC-005
+Test Description: Verify website is responsive on mobile screen sizes.
+Preconditions: Use Chrome DevTools → mobile emulation (e.g., iPhone 14, 390px width) or a physical device.
+Test Steps:
+
+Open Chrome DevTools (F12)
+Toggle device toolbar → select mobile device
+Navigate to the website
+Scroll through all sections
+
+
+Expected Result: Navbar collapses to hamburger menu; product cards stack vertically; text is readable without horizontal scrolling
+
+
+TC-006: Responsive Layout — Tablet View (Chrome)
+
+Test Case ID: TC-006
+Test Description: Verify layout adapts correctly on tablet screen sizes.
+Preconditions: Chrome DevTools → tablet emulation (e.g., iPad, 768px width).
+Test Steps:
+
+Open Chrome DevTools
+Set viewport to 768px (tablet)
+Navigate to website and browse all sections
+
+
+Expected Result: Layout adjusts to 2-column grid; no overlapping elements; images scale proportionally
+
+
+TC-007: Navigation Links — All Browsers
+
+Test Case ID: TC-007
+Test Description: Verify all navigation links work and are not broken.
+Preconditions: Website loaded on Chrome, Firefox, Edge, Safari.
+Test Steps:
+
+Click each link in the navbar (Home, Categories, Cart, etc.)
+Check if each link navigates to the correct page/section
+Use browser back button and verify it works
+
+
+Expected Result: All links navigate correctly; no 404 errors; no broken anchors
+
+
+TC-008: Product Images Loading
+
+Test Case ID: TC-008
+Test Description: Verify all product images load across all browsers and devices.
+Preconditions: Website loaded; network connection stable.
+Test Steps:
+
+Open the website in each browser
+Scroll through the product listing page
+Check for broken image icons or missing visuals
+
+
+Expected Result: All product images load fully with correct aspect ratios; no broken image placeholders
+
+
+TC-009: Add to Cart Functionality
+
+Test Case ID: TC-009
+Test Description: Verify "Add to Cart" button works across browsers.
+Preconditions: Website is loaded on each browser.
+Test Steps:
+
+Click on any product
+Click the "Add to Cart" button
+Navigate to the cart icon/page
+
+
+Expected Result: Product is added to the cart consistently across Chrome, Firefox, Safari, and Edge
+
+
+TC-010: Font & CSS Rendering — Cross-Browser
+
+Test Case ID: TC-010
+Test Description: Verify fonts and CSS styles render uniformly across browsers.
+Preconditions: Website loaded in all browsers.
+Test Steps:
+
+Open website in Chrome, Firefox, Safari, Edge
+Compare font sizes, button styles, colors, and spacing visually
+
+
+Expected Result: No significant visual differences; font fallbacks work if Google Fonts fail to load
+
+
+TC-011: Page Load Performance — Mobile Network
+
+Test Case ID: TC-011
+Test Description: Verify page loads within acceptable time on a simulated mobile network.
+Preconditions: Chrome DevTools → Network tab → set to "Slow 3G".
+Test Steps:
+
+Open Chrome DevTools → Network → select "Slow 3G"
+Navigate to the website
+Measure page load time
+
+
+Expected Result: Page loads within 5–8 seconds; critical content (navbar, hero) loads first (lazy loading for images is acceptable)
+
+
+TC-012: Footer Links & Information
+
+Test Case ID: TC-012
+Test Description: Verify footer links and content are visible and functional across all devices.
+Preconditions: Website loaded on desktop and mobile.
+Test Steps:
+
+Scroll to the bottom of the page
+Click each footer link
+Check on mobile that footer doesn't overflow
+
+
+Expected Result: Footer links work; footer stacks properly on mobile; no horizontal overflow
